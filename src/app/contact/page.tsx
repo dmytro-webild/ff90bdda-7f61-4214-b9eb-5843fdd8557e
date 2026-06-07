@@ -81,7 +81,6 @@ export default function ContactPage() {
 
         <FooterLogoEmphasis
           logoText="Webild"
-          copyrightText="© 2026 | Webild"
           columns={commonFooterColumns}
         />
       </ReactLenis>

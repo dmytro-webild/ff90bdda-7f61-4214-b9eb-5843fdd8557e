@@ -51,7 +51,6 @@ export default function WebAgency2Page() {
             inputPlaceholder="Enter your email"
             buttonText="Get Free Consultation"
             onSubmit={(email: string) => console.log("Email submitted:", email)}
-            buttonAnimation="slide-up"
           />
         </div>
         <div id="services" data-section="services">
@@ -226,7 +225,7 @@ export default function WebAgency2Page() {
             tag="Ready to Grow?"
             title="Let's Elevate Your Social Presence."
             description="Schedule a free consultation to see how our strategies can transform your brand's online impact."
-            background={{ variant: "floatingGradient" }}
+            background={{ variant: "radial-gradient" }}
             buttons={[
               { text: "Book a Free Consultation", href: "#contact" },
               { text: "View Our Portfolio", href: "#work" },
